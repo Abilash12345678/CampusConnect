@@ -1,0 +1,19 @@
+/* StudentsForm.css */
+
+.card {
+  border-radius: 0.75rem;
+}
+
+.table {
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+input.form-control {
+  transition: border-color 0.3s;
+}
+
+input.form-control:focus {
+  border-color: #198754; /* Bootstrap green */
+  box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25);
+}
